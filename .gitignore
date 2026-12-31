@@ -65,6 +65,10 @@ coverage/
 .next/
 .nuxt/
 .vite/
+# Preserve the only surviving frontend application artifact. Its editable
+# frontend source is not present in the local project.
+!/frontend/dist/
+!/frontend/dist/**
 *.tsbuildinfo
 .eslintcache
 

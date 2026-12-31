@@ -31,11 +31,18 @@ support. The analysis package contains calibration, classification and
 segmentation metrics, statistical summaries, causal analyses, and no-tumor
 safety summaries.
 
-There are no training entry-point scripts in the included source. The model
-modules define architectures and losses, while the tests exercise components
-and APIs. No backend or frontend application source is present in this
-workspace; the existing backend files are Python cache artifacts and the
-frontend files are installed dependencies or compiled output.
+There are no standalone training entry-point scripts. A recovered Jupyter
+research workflow notebook in `notebooks/` contains the staged experiment and
+analysis workflow, including training and evaluation phases. Its saved outputs
+were cleared; review its local dataset, checkpoint, and environment setup
+before running cells.
+
+The local project has no editable backend or frontend source. The repository
+includes the surviving compiled frontend distribution under `frontend/dist/`
+because no frontend source or source maps are available. The backend directory
+contains only Python bytecode and test caches, so a backend implementation
+cannot be restored from the available files. The compiled frontend expects a
+local API at `http://127.0.0.1:8000`.
 
 ## Repository layout
 
@@ -47,6 +54,10 @@ nexera_2d/
   inference/         Model loading, preprocessing and prediction helpers
   models/            Classification, segmentation and TrustSeg architectures
   preprocessing/     Dataset loading, transforms, splitting, audit and checks
+notebooks/
+  NEXERA_2D_research_workflow.ipynb
+                     Recovered source-only experiment workflow (phases 0–16)
+frontend/dist/       Surviving compiled frontend assets; editable source absent
 models/trustseg/
   config.json        Class names and recorded experiment metadata
 requirements.txt     Python dependencies
@@ -132,8 +143,10 @@ research checks and do not establish clinical performance.
 ## Current limitations
 
 - This is research software and has not been validated for clinical use.
-- No training orchestration scripts, bundled datasets, checkpoints, or
-  deployable frontend/backend application source are included.
+- No standalone training scripts, bundled datasets, or model checkpoints are
+  included. The experiment notebook contains training workflow cells.
+- The frontend source and backend source are missing locally. Only the compiled
+  frontend distribution remains; backend bytecode is not published.
 - Model architecture availability does not imply trained task-specific weights
   are available. Supply a compatible checkpoint for trained inference.
 - Results depend on dataset provenance, preprocessing, checkpoint compatibility,
