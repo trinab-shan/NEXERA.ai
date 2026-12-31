@@ -1,0 +1,20 @@
+{
+  "class_names": [
+    "glioma",
+    "meningioma",
+    "pituitary",
+    "no_tumor"
+  ],
+  "image_size": 256,
+  "gate": 0.86,
+  "gate_no_tumor": 0.95,
+  "temperature": 1.5446580648422241,
+  "test_metrics": {
+    "accuracy": 0.98,
+    "macro_f1": 0.98,
+    "dice": 0.828,
+    "iou": 0.7349
+  },
+  "gradcam_pointing_game": 0.517,
+  "notes": "Research prototype. Not for autonomous diagnosis."
+}

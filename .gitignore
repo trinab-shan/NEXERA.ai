@@ -1,0 +1,87 @@
+# Python bytecode and test/tool caches
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.ipynb_checkpoints/
+htmlcov/
+.coverage
+coverage.xml
+
+# Local Python environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local datasets and archives (including nested copies)
+data/
+**/data/
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# Model weights and checkpoints
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+*.h5
+*.hdf5
+*.keras
+*.model
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Generated predictions, experiments, and logs
+predict_dump.txt
+outputs/
+runs/
+logs/
+wandb/
+mlruns/
+lightning_logs/
+
+# Frontend dependencies and generated bundles
+node_modules/
+dist/
+build/
+coverage/
+.next/
+.nuxt/
+.vite/
+*.tsbuildinfo
+.eslintcache
+
+# This directory currently contains only a generated checkpoint summary;
+# it is a separate/incomplete experiment, not part of the NEXERA 2D package.
+/unet_resnet34/
+
+# Operating system and IDE state
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Temporary and editor files
+*.tmp
+*.temp
+*.swp
+*.bak
+*~

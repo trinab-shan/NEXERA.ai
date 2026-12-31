@@ -1,0 +1,12 @@
+numpy
+pandas
+Pillow
+scipy
+scikit-learn
+imagehash
+tqdm
+torch
+torchvision
+timm
+segmentation-models-pytorch
+pytest
