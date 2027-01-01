@@ -1,4 +1,4 @@
-# NEXERA 2D
+# NEXERA 2D (3D is under active development, will update soon)
 
 NEXERA 2D is a research prototype for 2D brain MRI classification and tumor
 segmentation. Its Python package includes preprocessing and dataset utilities,
